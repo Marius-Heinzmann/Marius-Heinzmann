@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, ich bin Marius
 
-<!--
-**Marius-Heinzmann/Marius-Heinzmann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatikstudent an der Hochschule Mannheim mit Fokus auf **Python-Backend-Entwicklung**, **IT-Automatisierung** und **Cybersecurity**.
 
-Here are some ideas to get you started:
+## Technischer Fokus
+- **Sprachen:** Python, SQL, Bash, Java (Grundlagen)
+- **Backend & Ops:** FastAPI, PostgreSQL, Linux, Docker, Git/GitHub Actions
+- **Security:** Log-Analyse, SIEM (Wazuh), OWASP-Grundlagen
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projekte: Software & Security
+- **auth-log-sentinel** – Python-CLI zur Erkennung von SSH-Brute-Force-Mustern *(in Arbeit)*
+- **vuln-asset-api** – Abgesicherte REST-API (FastAPI + PostgreSQL) für IT-Asset- & Schwachstellenmanagement *(geplant)*
+
+## Projekte: KI & Automatisierung
+- **ai-business-automation** – Automatisierte B2B-Prozess-Pipeline *(geplant)*
+- **rag-knowledge-assistant** – RAG-Dokumentenassistent mit Python & LLMs *(geplant)*
+
+## Kontakt
+- Standort: Region Mannheim / Rhein-Neckar
