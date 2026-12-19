@@ -1,19 +1,19 @@
-# Hi, ich bin Marius
+# Hi, I'm Marius
 
-Informatikstudent an der Hochschule Mannheim mit Fokus auf **Python-Backend-Entwicklung**, **IT-Automatisierung** und **Cybersecurity**.
+Computer Science student at Hochschule Mannheim with a focus on **Python backend development**, **IT automation**, and **cybersecurity**.
 
-## Technischer Fokus
-- **Sprachen:** Python, SQL, Bash, Java (Grundlagen)
+## Technical Focus
+- **Languages:** Python, SQL, Bash, Java (basics)
 - **Backend & Ops:** FastAPI, PostgreSQL, Linux, Docker, Git/GitHub Actions
-- **Security:** Log-Analyse, SIEM (Wazuh), OWASP-Grundlagen
+- **Security:** Log analysis, SIEM (Wazuh), OWASP fundamentals
 
-## Projekte: Software & Security
-- **auth-log-sentinel** – Python-CLI zur Erkennung von SSH-Brute-Force-Mustern *(in Arbeit)*
-- **vuln-asset-api** – Abgesicherte REST-API (FastAPI + PostgreSQL) für IT-Asset- & Schwachstellenmanagement *(geplant)*
+## Projects: Software & Security
+- **auth-log-sentinel** – Python CLI for detecting SSH brute-force patterns with regex IPv4 extraction, `--threshold`, and JSON export *(completed)*
+- **vuln-asset-api** – Secured REST API (FastAPI + PostgreSQL) for IT asset & vulnerability management *(planned)*
 
-## Projekte: KI & Automatisierung
-- **ai-business-automation** – Automatisierte B2B-Prozess-Pipeline *(geplant)*
-- **rag-knowledge-assistant** – RAG-Dokumentenassistent mit Python & LLMs *(geplant)*
+## Projects: AI & Automation
+- **ai-business-automation** – Automated B2B process pipeline *(planned)*
+- **rag-knowledge-assistant** – RAG document assistant built with Python & LLMs *(planned)*
 
-## Kontakt
-- Standort: Region Mannheim / Rhein-Neckar
+## Contact
+- Location: Mannheim / Rhine-Neckar region, Germany
