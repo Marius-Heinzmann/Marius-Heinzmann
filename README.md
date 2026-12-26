@@ -1,15 +1,15 @@
 # Hi, I'm Marius
 
-Computer Science student at Hochschule Mannheim with a focus on **Python backend development**, **IT automation**, and **cybersecurity**.
+Computer Science student at Hochschule Mannheim with a focus on **Python CLI tooling**, **IT automation**, and **Linux/Git workflows**.
 
 ## Technical Focus
 - **Languages:** Python, SQL, Bash, Java (basics)
-- **Backend & Ops:** FastAPI, PostgreSQL, Linux, Docker, Git/GitHub Actions
-- **Security:** Log analysis, SIEM (Wazuh), OWASP fundamentals
+- **Backend & Ops:** Linux, Git/GitHub Actions, `pytest`, Docker (basics)
+- **Security:** SSH log analysis & brute-force detection basics
 
 ## Projects: Software & Security
-- **auth-log-sentinel** – Python CLI for detecting SSH brute-force patterns with regex IPv4 extraction, `--threshold`, and JSON export *(completed)*
-- **vuln-asset-api** – Secured REST API (FastAPI + PostgreSQL) for IT asset & vulnerability management *(planned)*
+- **auth-log-sentinel** – Zero-dependency Python CLI for detecting SSH brute-force patterns with regex IPv4 extraction, `--threshold`, JSON/CSV export, `pytest`, and GitHub Actions CI *(v0.3.0)*
+- **api-pulse** – Zero-dependency Python CLI API health monitor measuring HTTP status and latency in milliseconds, with offline `pytest` tests and GitHub Actions CI *(v0.1.0)*
 
 ## Projects: AI & Automation
 - **ai-business-automation** – Automated B2B process pipeline *(planned)*
@@ -17,3 +17,4 @@ Computer Science student at Hochschule Mannheim with a focus on **Python backend
 
 ## Contact
 - Location: Mannheim / Rhine-Neckar region, Germany
+- GitHub: [Marius-Heinzmann](https://github.com/Marius-Heinzmann)
